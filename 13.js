@@ -1,6 +1,6 @@
 // to  make function that  display  only  the  positive  number in array  use  for of 
  function positivenumber(array1){
-    let odd[];
+    let odd=[];
     for(odd of array1){
         if(array1 >=0){
             odd.push(array1);
