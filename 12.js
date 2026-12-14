@@ -2,7 +2,7 @@ function oddnumber(arr1){
     let odd=[];
     for(let i=0;i<arr1.length;i++){
         if(arr1[i]%2!=0){
-            add.push(arr1[i]);
+            odd.push(arr1[i]);
         }
     }
     return odd;
