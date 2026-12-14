@@ -18,3 +18,18 @@
 // 2. The number must be even.
 // 3. The number must be greater than 10.
 // Important: You MUST use a for...of loop. Do not use .filter().
+
+function analyzeNumbers(array1){
+    let newarray=[];
+    for(let number of array1){
+        if(number>0 && number%2==0 && number>10){
+            newarray.push(number);
+        }
+    }
+    return newarray;
+}
+let array1=[
+    2, 5, 8, 12, 15, 18, 20,
+    25, 30, 35, 40, -12, -20, 50
+];
+console.log(analyzeNumbers(array1));
