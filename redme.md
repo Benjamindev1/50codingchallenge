@@ -1,0 +1,1 @@
+i have   try  my  self  to  collect  50  challenge to check  my  understanding  in javascript  to  master  all function array  and  ather  way 
