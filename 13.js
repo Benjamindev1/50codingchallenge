@@ -3,7 +3,7 @@
     let odd=[];
     for(let number of array1){
         if(number >=0){
-            odd.push(array1);
+            odd.push(number);
         }
     }
     return odd;    
