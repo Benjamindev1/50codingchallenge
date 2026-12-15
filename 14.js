@@ -25,7 +25,7 @@
 // to  make function that  display  Fibonacci  without  use  function recursive 
 let first=0;
 let  second=1;
-next=first+second;
+let next=first+second;
 let fibonacci=[first,second];
 for(let i=2;i<10;i++){
     first=second;
