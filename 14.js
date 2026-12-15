@@ -28,5 +28,8 @@ let  second=1;
 next=first+second;
 let fibonacci=[first,second];
 for(let i=2;i<10;i++){
-    
+    first=second;
+    second=next;
+    next=first+second;
+    fibonacci.push(next);
 }
