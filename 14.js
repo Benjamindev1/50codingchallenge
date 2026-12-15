@@ -1,6 +1,6 @@
 //write  function that  display  only  positive  number   use .filter()
 function positiveNumbers(array1){
-    array1.filter(function(number){
+    return array1.filter(function(number){
         return number<0;
     });
 }
