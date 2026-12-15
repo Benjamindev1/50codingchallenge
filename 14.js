@@ -13,6 +13,9 @@
 function checkMaximum(array2){
 let max=array2[0];
 for(let number of array2){
-
+if(number>max){
+    max=number;
 }
+}
+return max;
 }
