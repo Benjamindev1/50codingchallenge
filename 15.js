@@ -9,5 +9,6 @@ function fibonacci(n){
     else{
         return fibonacci(n-1)+fibonacci(n-2);
     }
+return n;
 }
 console.log(fibonacci(5));
