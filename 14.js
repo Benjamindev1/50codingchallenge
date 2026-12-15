@@ -1,5 +1,5 @@
 function getArray(array1){
-    return filter(array1, function(number){
+    return array1.filter(array1, function(number){
         return number>0;
     });
 }
