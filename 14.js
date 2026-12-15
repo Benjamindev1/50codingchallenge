@@ -33,3 +33,4 @@ for(let i=2;i<10;i++){
     next=first+second;
     fibonacci.push(next);
 }
+console.log(fibonacci);
