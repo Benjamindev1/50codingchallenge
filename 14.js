@@ -11,5 +11,8 @@
 
 // also  add function that  check  in array  and  display  maximum number 
 function checkMaximum(array2){
+let max=array2[0];
+for(let number of array2){
 
+}
 }
