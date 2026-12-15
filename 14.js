@@ -23,3 +23,5 @@
 // console.log(checkMaximum(array2));
 
 // to  make function that  display  Fibonacci  without  use  function recursive 
+let first=0;
+let  second=1;
