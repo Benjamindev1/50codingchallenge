@@ -10,14 +10,14 @@
 
 
 // also  add function that  check  in array  and  display  maximum number 
-function checkMaximum(array2){
-let max=array2[0];
-for(let number of array2){
-if(number>max){
-    max=number;
-}
-}
-return max;
-}
-let array2=[1,2,3,4,5,6,7,8,9,10,-1,-2,-3,-4,-5,-6,-7,-8,-9,-10];
-console.log(checkMaximum(array2));
+// function checkMaximum(array2){
+// let max=array2[0];
+// for(let number of array2){
+// if(number>max){
+//     max=number;
+// }
+// }
+// return max;
+// }
+// let array2=[1,2,3,4,5,6,7,8,9,10,-1,-2,-3,-4,-5,-6,-7,-8,-9,-10];
+// console.log(checkMaximum(array2));
