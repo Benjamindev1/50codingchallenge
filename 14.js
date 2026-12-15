@@ -7,3 +7,6 @@ function positiveNumbers(array1){
 let array1=[1,2,3,4,5,6,7,8,9,10,-1,-2,-3,-4,-5,-6,-7,-8,-9,-10];
 console.log(positiveNumbers(array1));
 
+
+
+// also  add function that  check  in array  and  display  maximum number 
