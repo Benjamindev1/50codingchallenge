@@ -11,5 +11,5 @@ function fibonacci(n){
     }
 return n;
 }
-console.log(fibonacci(5));
+console.log(fibonacci(6));
 
