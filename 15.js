@@ -63,6 +63,7 @@ function reverseFunction(str){
     }
 }
 
+reverseFunction("Programming");
 
 
 
