@@ -24,5 +24,5 @@ function factorialSum(n){
 
 }
 
-factorialSum(5);
+console,log(factorialSum(5));
 
