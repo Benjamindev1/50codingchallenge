@@ -29,5 +29,5 @@ function checkPrimeNumber(n) {
 
     return true;
 }
-let n=1;
+let n=7;
 console.log(checkPrimeNumber(n));
