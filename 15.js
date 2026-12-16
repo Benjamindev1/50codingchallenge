@@ -15,8 +15,8 @@
 
 
 
-function factorialSum(n){
-    if(n===0){
+// function factorialSum(n){
+//     if(n===0){
 //         return 0;
 //     }
 //     if(n>0){
