@@ -53,7 +53,7 @@
 
 
 
-
+// function recusive  that  reverses a string without using loops or built-in reverse methods. The function takes a string as input and returns the reversed string by recursively calling itself until the base case is reached.
 function reverseFunction(str){
     if(str===""){
         return "";
