@@ -86,12 +86,12 @@ function factirial(n){
         return 1;
     }
     if(n>0){
-        return n*factirial(n-1);
+        return n*factirial(n-1);//5*4*3*2*1=120
 
     }
     return n;
 }
-connsole.log(factirial(5));
+console.log(factirial(5));
 
 
 
