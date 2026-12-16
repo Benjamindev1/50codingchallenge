@@ -66,19 +66,21 @@
 // console.log(reverseFunction("Programming"));
 
 // Question 1: Fibonacci using recursion.
-function fibonacci(n){
-    // let a=0;
-    // let b=1;
-    // let c=a+b;
-    if(n===0){
-        return 0;
-    }
-    if(n===1){
-        return 1;
-    }
-    return fibonacci(n-1)+fibonacci(n-2);
-}
-console.log(fibonacci(6));
+// function fibonacci(n){
+//     // let a=0;
+//     // let b=1;
+//     // let c=a+b;
+//     if(n===0){
+//         return 0;
+//     }
+//     if(n===1){
+//         return 1;
+//     }
+//     return fibonacci(n-1)+fibonacci(n-2);
+// }
+// console.log(fibonacci(6));
+
+
 
 
 
