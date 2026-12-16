@@ -29,13 +29,13 @@ function factorialSum(n){
 console.log(factorialSum(5));
 
 
-Your final recursion challenge
-Difficulty: Hard
-Challenge: Reverse a string using recursion.
+// Your final recursion challenge
+// Difficulty: Hard
+// Challenge: Reverse a string using recursion.
 
-Write a function that reverses a string without using:
-- for loops
-- while loops
-- .reverse()
-- A second function that performs the reversal
+// Write a function that reverses a string without using:
+// - for loops
+// - while loops
+// - .reverse()
+// - A second function that performs the reversal
 
