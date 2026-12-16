@@ -17,7 +17,7 @@ function factorialSum(n){
     if(n===0){
         return 0;
     }
-    else{
+    if(n>0){
         return n+factorialSum(n-1);    //5+4+3+2+1+0=15
     }   
     return n;
