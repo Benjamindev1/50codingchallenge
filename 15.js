@@ -93,18 +93,22 @@
 // }
 // console.log(factirial(5));
 // Question 3: Sum of numbers using recursion
-function sumOfNumbers(n){
-    if(n===0){
-        return 0;
-    }
-    if(n>0){
-        return n+sumOfNumbers(n-1); //5+4+3+2+1+0=15
-    }
-    return n;
+// function sumOfNumbers(n){
+//     if(n===0){
+//         return 0;
+//     }
+//     if(n>0){
+//         return n+sumOfNumbers(n-1); //5+4+3+2+1+0=15
+//     }
+//     return n;
 
+// }
+// console.log(sumOfNumbers(5));
+
+
+function reverseStringi(str){
+    
 }
-console.log(sumOfNumbers(5));
-
 
 
 
