@@ -80,18 +80,18 @@
 // }
 // console.log(fibonacci(6));
 
-// 2: Factorial recursion.
-function factirial(n){
-    if(n==0){
-        return 1;
-    }
-    if(n>0){
-        return n*factirial(n-1);//5*4*3*2*1=120
+// // 2: Factorial recursion.
+// function factirial(n){
+//     if(n==0){
+//         return 1;
+//     }
+//     if(n>0){
+//         return n*factirial(n-1);//5*4*3*2*1=120
 
-    }
-    return n;
-}
-console.log(factirial(5));
+//     }
+//     return n;
+// }
+// console.log(factirial(5));
 
 
 
