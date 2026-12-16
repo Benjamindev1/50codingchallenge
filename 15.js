@@ -86,9 +86,11 @@ function factirial(n){
         return 1;
     }
     if(n>0){
-        
+        return n*factirial(n-1);
+
     }
 }
+connsole.log(factirial(5));
 
 
 
