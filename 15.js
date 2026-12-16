@@ -23,3 +23,5 @@ function factorialSum(n){
 
 }
 
+factorialSum(5);
+
