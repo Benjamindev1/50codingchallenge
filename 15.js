@@ -107,7 +107,14 @@
 
 
 function reverseStringi(str){
-    
+    if(str===""){
+        return "";
+    }
+    if(str.length===1){
+        return str;
+    }
+    return str[str.length-1] + reverseStringi(str.slice(0,-1));
+
 }
 
 
