@@ -59,9 +59,8 @@ function reverseFunction(str){
         return "";
     }
     if(str.length===1){
-        return str[str.length-1]+ str[reverseFunction(str.slice(0,-1))];
+       return str;
     }
-    // return str[str.length-1]+reverseFunction(str.slice(0,-1));
 }
 console.log(reverseFunction("Programming"));
 
