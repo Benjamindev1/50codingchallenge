@@ -13,6 +13,8 @@
 // }
 // console.log(fibonacci(6));
 
+
+
 function factorialSum(n){
     if(n===0){
         return 0;
@@ -25,4 +27,15 @@ function factorialSum(n){
 }
 
 console.log(factorialSum(5));
+
+
+Your final recursion challenge
+Difficulty: Hard
+Challenge: Reverse a string using recursion.
+
+Write a function that reverses a string without using:
+- for loops
+- while loops
+- .reverse()
+- A second function that performs the reversal
 
