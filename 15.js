@@ -103,6 +103,7 @@ function sumOfNumbers(n){
     return n;
 
 }
+console.log(sumOfNumbers(5));
 
 
 
