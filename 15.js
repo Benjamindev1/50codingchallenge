@@ -48,5 +48,5 @@ function  stringReverse(str){
     }
     return  str[str.length-1]+stringReverse(str.slice(0,-1));
 }
-console.log(stringReverse("hello"));
+console.log(stringReverse("h"));
 
