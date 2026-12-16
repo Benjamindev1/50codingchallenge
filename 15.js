@@ -67,9 +67,9 @@
 
 // Question 1: Fibonacci using recursion.
 function fibonacci(n){
-    let a=0;
-    let b=1;
-    let c=a+b;
+    // let a=0;
+    // let b=1;
+    // let c=a+b;
     if(n===0){
         return 0;
     }
