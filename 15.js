@@ -80,6 +80,8 @@
 // }
 // console.log(fibonacci(6));
 
+// 2: Factorial recursion.
+
 
 
 
