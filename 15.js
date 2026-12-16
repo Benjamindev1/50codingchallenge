@@ -43,7 +43,10 @@ function  stringReverse(str){
     if(str===""){
         return "";
     }
-    else
-
-}
+    if(str.length===1){
+//         return str;
+//     }
+//     return  str[str.length-1]+stringReverse(str.slice(0,-1));
+// }
+// console.log(stringReverse("hello"));
 
