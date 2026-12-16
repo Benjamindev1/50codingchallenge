@@ -54,16 +54,16 @@
 
 
 // function recusive  that  reverses a string without using loops or built-in reverse methods. The function takes a string as input and returns the reversed string by recursively calling itself until the base case is reached.
-function reverseFunction(str){
-    if(str===""){
-        return "";
-    }
-    if(str.length===1){
-       return str;
-    }
-    return str[str.length-1]+ reverseFunction(str.slice(0 ,-1));
-}
-console.log(reverseFunction("Programming"));
+// function reverseFunction(str){
+//     if(str===""){
+//         return "";
+//     }
+//     if(str.length===1){
+//        return str;
+//     }
+//     return str[str.length-1]+ reverseFunction(str.slice(0 ,-1));
+// }
+// console.log(reverseFunction("Programming"));
 
 
 
