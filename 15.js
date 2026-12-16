@@ -63,8 +63,6 @@ function reverseFunction(str){
     }
     // return str[str.length-1]+reverseFunction(str.slice(0,-1));
 }
-let str="Programming";
-
 console.log(reverseFunction("Programming"));
 
 
