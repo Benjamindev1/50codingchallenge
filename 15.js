@@ -63,7 +63,7 @@ function reverseFunction(str){
     }
 }
 
-reverseFunction("Programming");
+console.log(reverseFunction("Programming"));
 
 
 
