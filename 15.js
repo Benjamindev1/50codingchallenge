@@ -98,7 +98,7 @@ function sumOfNumbers(n){
         return 0;
     }
     if(n>0){
-        return n+sumOfNumbers(n-1);
+        return n+sumOfNumbers(n-1); //5+4+3+2+1+0=15
     }
     return n;
 
