@@ -116,6 +116,7 @@ function reverseStringi(str){
     return str[str.length-1] + reverseStringi(str.slice(0,-1));
 
 }
+console.log(reverseStringi("Benjamin"));
 
 
 
