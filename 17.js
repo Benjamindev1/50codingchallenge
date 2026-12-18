@@ -20,7 +20,7 @@
 // Example:
 // let number = 58321;
 
-// function countDigits(num){
+function countDigits(num){
     let count=0;
     while(num >0){
         count ++;
