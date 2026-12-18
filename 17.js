@@ -26,6 +26,8 @@ function countDigits(num){
         count ++;
         num = Math.floor(num / 10);
     }
+
+    
     return count;
 }
 let number = 58321;
