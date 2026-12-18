@@ -3,6 +3,9 @@
 // of a positive integer number
 function sumOfDigits(num){
 let sum = 0;
+while(num >0){
+    
+}
 
 
 }
