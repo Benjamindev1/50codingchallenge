@@ -11,4 +11,4 @@ return sum;
 
 }
 let num=12345;
-console.log(sumOfDigits(num));
+// console.log(sumOfDigits(num));
