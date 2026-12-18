@@ -21,8 +21,8 @@
 // let number = 58321;
 
 function countDigits(num){
-    let count=0;
-    while(num >0){
+    // let count=0;
+    // while(num >0){
         count ++;
     }
     return count;
