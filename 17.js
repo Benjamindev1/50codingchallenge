@@ -4,7 +4,8 @@
 function sumOfDigits(num){
 let sum = 0;
 while(num >0){
-    return sum +=num % 10;
+    sum +=num % 10;
+    num = Math.floor(num / 10);
 }
 
 
