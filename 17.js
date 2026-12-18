@@ -40,3 +40,5 @@ function countDigitsRecursive(num) {
         return 0;
     }
     if(num < 10){
+        retuurn 1;
+    }
