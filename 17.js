@@ -22,4 +22,5 @@
 
 function countDigits(num){
     let count=0;
+    wh
 }
