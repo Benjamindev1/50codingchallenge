@@ -25,7 +25,7 @@ function countDigits(num){
     while(num >0){
         // count ++;
     }
-    return count;
+    // return count;
 }
 let number = 58321;
 console.log(countDigitals(numbers));
