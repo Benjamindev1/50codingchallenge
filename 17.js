@@ -25,4 +25,5 @@ function countDigits(num){
     while(num >0){
         count ++;
     }
+    return count;
 }
