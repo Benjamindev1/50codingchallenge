@@ -42,4 +42,3 @@ function countDigitsRecursive(num) {
     if(num < 10){
         retuurn 1;
     }
-    return 1 + countDigitsRecursive(Math.floor(num / 10));
