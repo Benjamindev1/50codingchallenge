@@ -19,3 +19,7 @@
 
 // Example:
 // let number = 58321;
+
+function countDigits(num){
+    let count=0;
+}
