@@ -29,4 +29,4 @@ function countDigits(num){
     return count;
 }
 let number = 58321;
-console.log(countDigits(number));// 5
+// console.log(countDigits(number));// 5
