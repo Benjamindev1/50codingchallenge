@@ -27,3 +27,5 @@ function countDigits(num){
     }
     return count;
 }
+let number = 58321;
+console.log(countDigitals(numbers));
