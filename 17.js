@@ -12,3 +12,10 @@ return sum;
 }
 let num=12345;
 console.log(sumOfDigits(num));
+
+// Count the digits of a number.
+
+// Write a JavaScript function that counts how many digits are in a positive integer.
+
+// Example:
+// let number = 58321;
