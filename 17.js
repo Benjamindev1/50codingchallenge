@@ -45,5 +45,7 @@ function countDigitsRecursive(num) {
 
 
     function countDigitsRecursive(num) {
-        
+
     }
+
+    return 1 + countDigitsRecursive(Math.floor(num / 10));
