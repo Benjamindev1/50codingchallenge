@@ -23,7 +23,7 @@
 function countDigits(num){
     let count=0;
     while(num >0){
-        // count ++;
+        count ++;
     }
     // return count;
 }
