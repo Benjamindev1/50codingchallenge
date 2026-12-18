@@ -4,7 +4,7 @@
 function sumOfDigits(num){
 let sum = 0;
 while(num >0){
-    
+    return sum +=num % 10;
 }
 
 
