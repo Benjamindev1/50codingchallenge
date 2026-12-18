@@ -22,5 +22,7 @@
 
 function countDigits(num){
     let count=0;
-    wh
+    while(num >0){
+        count ++;
+    }
 }
