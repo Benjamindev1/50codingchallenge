@@ -10,5 +10,5 @@ while(num >0){
 return sum;
 
 }
-let num=12345;
+// let num=12345;
 console.log(sumOfDigits(num));
