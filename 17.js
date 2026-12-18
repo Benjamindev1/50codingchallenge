@@ -27,8 +27,12 @@ function countDigits(num){
         num = Math.floor(num / 10);
     }
 
-    
+
     return count;
 }
 let number = 58321;
 console.log(countDigits(number));// 5
+
+
+
+function countDigitsRecursive(num) {
