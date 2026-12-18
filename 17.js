@@ -36,3 +36,6 @@ console.log(countDigits(number));// 5
 
 
 function countDigitsRecursive(num) {
+    if(num ===0){
+        return 0;
+    }
